@@ -1,3 +1,10 @@
+<a href="https://mitis.dev/en/open-source/#terraform">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.png">
+    <img src="docs/assets/banner-light.png" width="100%" alt="mitis — Public gateway.">
+  </picture>
+</a>
+
 # terraform-scaleway-public-gateway
 
 Creates a Scaleway Public Gateway, its flexible IP, and its attachments to one or more
